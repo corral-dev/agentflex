@@ -436,7 +436,7 @@ dependencies = [
 [[package]]
 name = "sesskit-stats"
 version = "0.1.0"
-source = "git+https://github.com/x0c/sesskit?rev=329b23371ab8cc8e421de2d2c455471590e434b9#329b23371ab8cc8e421de2d2c455471590e434b9"
+source = "git+https://github.com/x0c/sesskit?rev=10d4b01e19a8fc430c7aab5db93d4b26bf79d2f5#10d4b01e19a8fc430c7aab5db93d4b26bf79d2f5"
 dependencies = [
  "memchr",
  "rayon",
