@@ -29,7 +29,7 @@ npx agentflex
 ```bash
 npx agentflex --month        # 最近 30 天
 npx agentflex --all          # 全部保留的历史
-npx agentflex --png week.png # 只导出图片后退出
+npx agentflex --png week.png # 生成图片后退出
 npx agentflex --json         # 以 JSON 输出数据
 npx agentflex --no-anim      # 不播放动画，直接显示最终卡片
 ```

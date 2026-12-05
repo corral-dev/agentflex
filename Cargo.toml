@@ -9,7 +9,7 @@ rust-version = "1.85"
 
 [dependencies]
 # Pinned SessKit commit; bump deliberately (AGENTS.md "Hard constraints").
-sesskit-stats = { git = "https://github.com/x0c/sesskit", rev = "10d4b01e19a8fc430c7aab5db93d4b26bf79d2f5" }
+sesskit-stats = { git = "https://github.com/x0c/sesskit", rev = "97a4bd7818d62356bbd1b2f0c7d60ba55f61093b" }
 crossterm = "0.28"
 flate2 = "1"
 serde_json = "1"
