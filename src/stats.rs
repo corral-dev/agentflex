@@ -1,7 +1,7 @@
-//! Card values aggregated from the SessKit engine projection (no parsing here).
+//! Card values aggregated from the SeshKit engine projection (no parsing here).
 
-use sesskit_stats::aggregate::{active_intervals, add_weekday_hours, peak_concurrency};
-use sesskit_stats::{Runtime, SessionStats};
+use seshkit_stats::aggregate::{active_intervals, add_weekday_hours, peak_concurrency};
+use seshkit_stats::{Runtime, SessionStats};
 use crate::i18n::Lang;
 use time::UtcOffset;
 

@@ -1,8 +1,8 @@
 # Builds the agentflex Rust binary for six targets and publishes the npm
 # platform packages on version tags.
 #
-# Layout note: sesskit-stats is a git dependency pinned by `rev` in
-# Cargo.toml, so the release builds exactly the reviewed SessKit commit.
+# Layout note: seshkit-stats is a git dependency pinned by `rev` in
+# Cargo.toml, so the release builds exactly the reviewed SeshKit commit.
 # AgentFlex is checked out under $GITHUB_WORKSPACE/AgentFlex and every cargo
 # step runs with working-directory AgentFlex.
 #

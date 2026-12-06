@@ -1,7 +1,7 @@
 # Continuous integration: build + test on all three OSes for pushes and PRs.
 # Tag pushes are excluded (the release workflow covers those).
-# sesskit-stats is a git dependency pinned by `rev` in Cargo.toml, so Cargo
-# fetches the reviewed SessKit commit itself; no second checkout is needed.
+# seshkit-stats is a git dependency pinned by `rev` in Cargo.toml, so Cargo
+# fetches the reviewed SeshKit commit itself; no second checkout is needed.
 name: ci
 
 on:

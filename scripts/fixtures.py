@@ -8,7 +8,7 @@ own data model (never by running agentflex).
 Usage:
     fixtures.py --home DIR --cwd-root DIR [--now EPOCH]
 
-Rules exercised (mirror sesskit-stats engine / src/sesskit/usage.py):
+Rules exercised (mirror seshkit-stats engine / src/seshkit/usage.py):
   - Claude: repeated message.id fragments with identical usage collapse to one;
     same id with differing values -> conflicted -> 0; usage without id -> 0;
     cost-state rows ignored; total = input+cache_read+cache_write+output.

@@ -45,7 +45,7 @@ LANG=en_US.UTF-8 npx agentflex   # force English
 
 ## Fast
 
-The default 7-day card is computed in well under a second on a heavy-use machine (about 900 MB of history): histories are read in parallel, pruned to the period, and only the fields that matter are decoded. The parsing engine is [SessKit](https://github.com/x0c/sesskit)'s native `sesskit-stats` crate, checked session by session against SessKit's reference implementation.
+The default 7-day card is computed in well under a second on a heavy-use machine (about 900 MB of history): histories are read in parallel, pruned to the period, and only the fields that matter are decoded. The parsing engine is [SeshKit](https://github.com/x0c/seshkit)'s native `seshkit-stats` crate, checked session by session against SeshKit's reference implementation.
 
 ## Platforms
 

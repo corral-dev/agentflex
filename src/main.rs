@@ -9,7 +9,7 @@ mod term;
 use std::io::IsTerminal;
 use std::time::{Instant, SystemTime};
 
-use sesskit_stats::{collect, home_dir, Window};
+use seshkit_stats::{collect, home_dir, Window};
 use stats::Period;
 use time::{OffsetDateTime, UtcOffset};
 
@@ -167,7 +167,7 @@ fn main() {
 }
 
 /// For `--all`, the period starts at the earliest activity actually seen.
-fn earliest(sessions: &[sesskit_stats::SessionStats], start: f64) -> f64 {
+fn earliest(sessions: &[seshkit_stats::SessionStats], start: f64) -> f64 {
     if start > 0.0 {
         return start;
     }

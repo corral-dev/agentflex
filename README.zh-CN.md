@@ -45,7 +45,7 @@ LANG=en_US.UTF-8 npx agentflex   # 强制英文
 
 ## 快
 
-在重度使用的机器上（约 900 MB 历史），默认 7 天的卡片不到 1 秒就统计完：多核并行读取，只读统计周期内的部分，只解析需要的字段。解析引擎是 [SessKit](https://github.com/x0c/sesskit) 的原生 `sesskit-stats`，并与 SessKit 的参考实现逐会话核对过。
+在重度使用的机器上（约 900 MB 历史），默认 7 天的卡片不到 1 秒就统计完：多核并行读取，只读统计周期内的部分，只解析需要的字段。解析引擎是 [SeshKit](https://github.com/x0c/seshkit) 的原生 `seshkit-stats`，并与 SeshKit 的参考实现逐会话核对过。
 
 ## 平台
 
