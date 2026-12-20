@@ -2,7 +2,7 @@
 name = "agentflex"
 version = "0.3.3"
 edition = "2021"
-license = "MIT"
+license-file = "LICENSE"
 description = "Animated, shareable card of your coding-agent week"
 repository = "https://github.com/corral-dev/agentflex"
 rust-version = "1.85"

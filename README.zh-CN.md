@@ -2,7 +2,7 @@
 
 **语言：** [English](README.md) | 简体中文
 
-[![npm version](https://img.shields.io/npm/v/agentflex?color=cb3837)](https://www.npmjs.com/package/agentflex) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/agentflex?color=cb3837)](https://www.npmjs.com/package/agentflex) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **一条命令，生成你这一周编程助手使用情况的动态卡片。**
 
@@ -63,4 +63,4 @@ agentflex 出自 [Corral](https://github.com/corral-dev/corral)：一个在终�
 
 ## 许可证
 
-MIT。PNG 导出内嵌了 [Spleen](https://github.com/fcambus/spleen)（BSD-2-Clause）和 [Fusion Pixel 缝合像素字体](https://github.com/TakWolf/fusion-pixel-font)（OFL-1.1）点阵字体的子集，许可证见 `assets/`。
+MITNC-1.0。PNG 导出内嵌了 [Spleen](https://github.com/fcambus/spleen)（BSD-2-Clause）和 [Fusion Pixel 缝合像素字体](https://github.com/TakWolf/fusion-pixel-font)（OFL-1.1）点阵字体的子集，许可证见 `assets/`。

@@ -12,7 +12,7 @@ name = "agentflex"
 version = "0.3.3" # keep in sync with Cargo.toml [package] version
 description = "Animated, shareable card of your coding-agent week"
 readme = "README.md"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
 requires-python = ">=3.8"
 
 [tool.maturin]

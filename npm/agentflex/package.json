@@ -2,7 +2,7 @@
   "name": "agentflex",
   "version": "0.0.0-dev",
   "description": "Animated, shareable card of your coding-agent week (terminal + PNG export)",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/corral-dev/agentflex.git"
